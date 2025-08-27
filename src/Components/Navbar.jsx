@@ -11,7 +11,7 @@ const Navbar = () => {
         </div>
         <ul className='flex gap-4 font-semibold text-2xl poppins-bold'>
          
-         <Link to="/" className='text-white'> Home</Link>
+         <Link to="/" className='text-white'> Home!</Link>
           <Link className='text-white'to="/Register">Getstart</Link>
             {/* <Link className='text-white'to="/Aboutus">Aboutus</Link> */}
             <Link className='text-white'to="/Aboutus">Plans</Link>
